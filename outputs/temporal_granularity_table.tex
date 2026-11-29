@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Ablation Study on Temporal Aggregation Granularity (Window Size $W$ and Stride $S$)}
+\label{tab:temporal_granularity_ablation}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{|c|c|r|c|c|c|c|c|}
+\hline
+\textbf{Window $W$} & \textbf{Stride $S$} & \textbf{Samples $N$} & \textbf{Accuracy (\%)} & \textbf{Macro F1} & \textbf{Healthy F1 ($C_0$)} & \textbf{Degraded F1 ($C_1$)} & \textbf{Delay $T_{\mathrm{detect}}$} \\ \hline
+3 s & 1 s & 60,082 & 88.38\% & 0.6860 & 0.9438 & 0.3558 & 2.5 s \\
+5 s & 1 s & 60,080 & 90.00\% & 0.7636 & 0.9519 & 0.5273 & 3.5 s \\
+8 s & 1 s & 60,077 & 92.65\% & 0.8462 & 0.9648 & 0.7010 & 5.0 s \\
+10 s & 1 s & 60,075 & 93.96\% & 0.8807 & 0.9712 & 0.7739 & 6.0 s \\
+15 s & 1 s & 60,070 & 95.95\% & 0.9269 & 0.9801 & 0.8655 & 8.5 s \\
+20 s & 1 s & 60,065 & 96.93\% & 0.9480 & 0.9843 & 0.9052 & 11.0 s \\
+3 s & 2 s & 30,041 & 86.32\% & 0.6300 & 0.9342 & 0.2685 & 3.5 s \\
+5 s & 2 s & 30,040 & 87.53\% & 0.7071 & 0.9409 & 0.4342 & 4.5 s \\
+8 s & 2 s & 30,039 & 90.26\% & 0.7916 & 0.9544 & 0.6016 & 6.0 s \\
+ \rowcolor[HTML]{E6F4EA} \textbf{10 s} & \textbf{2 s} & \textbf{30,038} & \textbf{91.51\%} & \textbf{0.8251} & \textbf{0.9606} & \textbf{0.6734} & \textbf{7.0 s} \\
+15 s & 2 s & 30,035 & 94.12\% & 0.8928 & 0.9715 & 0.8051 & 9.5 s \\
+20 s & 2 s & 30,033 & 95.44\% & 0.9165 & 0.9784 & 0.8611 & 12.0 s \\
+\hline
+\end{tabular}%
+}
+\end{table}

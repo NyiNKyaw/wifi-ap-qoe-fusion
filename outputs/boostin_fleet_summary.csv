@@ -1,0 +1,4 @@
+Policy,Total_Reports,Total_Uplink_MB,Bandwidth_Saved_Pct,Anomalies_Captured,Anomalies_Missed,Recall_Pct,Uplink_Contention_Risk
+Periodic 1.0s Streaming (Baseline 1),360000,411.9873046875,0.0,53172,0,100.0,Severe (Continuous Airtime Saturation)
+Naive Static RSSI < -70 dBm (Baseline 2),2376,2.7191162109375,99.34,1302,51869,2.45,Minimal (Inactive)
+Proposed BoostIn Trigger (tau = 1.78),113760,130.18798828125,68.4,50247,2924,94.5,Low (Selective On-Demand)

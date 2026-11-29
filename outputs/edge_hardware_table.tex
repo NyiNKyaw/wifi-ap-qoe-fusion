@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Edge Hardware Feasibility and Concurrency Scaling Benchmark (SLA Limit: 1{,}000\,ms)}
+\label{tab:edge_hardware_feasibility}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{|r|r|r|r|r|c|c|}
+\hline
+\textbf{Concurrent APs} & \textbf{Epoch Delay (ms)} & \textbf{Latency / AP ($\mu$s)} & \textbf{Throughput (AP/s)} & \textbf{CPU Core Usage} & \textbf{SLA Headroom} & \textbf{Compliance} \\ \hline
+10 & 9.89 ms & 989.1 $\mu$s & 1,011.0 & 0.99\% & 99.0\% & PASSED ($<1$s) \\
+25 & 9.72 ms & 388.6 $\mu$s & 2,573.1 & 0.97\% & 99.0\% & PASSED ($<1$s) \\
+50 & 10.78 ms & 215.6 $\mu$s & 4,638.6 & 1.08\% & 98.9\% & PASSED ($<1$s) \\
+ \rowcolor[HTML]{E6F4EA} \textbf{100} & \textbf{10.01 ms} & \textbf{100.1 $\mu$s} & \textbf{9,993.4} & \textbf{1.00\%} & \textbf{99.0\%} & \textbf{PASSED ($<1$s)} \\
+200 & 10.15 ms & 50.8 $\mu$s & 19,702.0 & 1.02\% & 99.0\% & PASSED ($<1$s) \\
+ \rowcolor[HTML]{E6F4EA} \textbf{500} & \textbf{9.49 ms} & \textbf{19.0 $\mu$s} & \textbf{52,684.7} & \textbf{0.95\%} & \textbf{99.1\%} & \textbf{PASSED ($<1$s)} \\
+1,000 & 10.74 ms & 10.7 $\mu$s & 93,066.7 & 1.07\% & 98.9\% & PASSED ($<1$s) \\
+\hline
+\end{tabular}%
+}
+\end{table}

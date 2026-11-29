@@ -1,0 +1,16 @@
+rank,feature_raw,feature_name,mean_abs_shap_points,case_sample_contribution
+1,diff rx bytes_mean,diff rx bytes_mean,0.8217131,-0.35490435
+2,diff rx bytes_min,diff rx bytes_min,0.3911912,-0.23373197
+3,diff rx bytes_range,diff rx bytes_range,0.313393,-0.12116914
+4,diff rx bytes_std,diff rx bytes_std,0.2647411,-0.14884347
+5,diff tx bytes_min,diff tx bytes_min,0.21654622,-0.1600694
+6,diff tx bytes_mean,diff tx bytes_mean,0.12875459,0.0642391
+7,diff rx bytes_max,diff rx bytes_max,0.10884112,-0.31099254
+8,diff tx bytes_range,diff tx bytes_range,0.067329116,0.047135588
+9,diff tx bytes_max,diff tx bytes_max,0.058499303,0.06961021
+10,diff tx bytes_std,diff tx bytes_std,0.03384615,-0.04834766
+11,rx phyrate_mean,Rx PHY Rate_mean,0.027568156,0.02585363
+12,tx phyrate_range,Tx PHY Rate_range,0.022141147,-0.037151854
+13,rx phyrate_range,Rx PHY Rate_range,0.020500366,0.010922809
+14,tx phyrate_min,Tx PHY Rate_min,0.0022574922,-0.010603209
+15,rx phyrate_min,Rx PHY Rate_min,0.0019928864,-0.004276101
